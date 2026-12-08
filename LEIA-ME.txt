@@ -1,0 +1,23 @@
+OXIDE PANEL — COMPILAÇÃO PELO CELULAR
+
+Este pacote inclui o projeto Android e um fluxo do GitHub Actions para compilar o APK na nuvem.
+Você não precisa instalar Android Studio no celular. É necessário ter uma conta GitHub.
+
+PASSOS:
+1. Extraia este ZIP no celular.
+2. No navegador, abra https://github.com/new e crie um repositório vazio (por exemplo: oxide-panel).
+3. No repositório, use Add file > Upload files e envie TODOS os arquivos e pastas extraídos,
+   incluindo a pasta oculta .github (se o navegador não mostrar pastas ocultas, habilite
+   "mostrar arquivos ocultos" no gerenciador de arquivos).
+4. Faça Commit changes.
+5. Abra a aba Actions do repositório.
+6. Se solicitado, habilite GitHub Actions.
+7. Escolha "Build OXIDE Android APK" e toque em Run workflow.
+8. Quando terminar com sucesso, abra a execução e baixe o artefato
+   "OXIDE-Panel-debug-APK". Extraia o ZIP do artefato para obter app-debug.apk.
+9. Toque no APK para instalar. O Android pode pedir permissão para instalar apps dessa origem.
+
+NOTAS:
+- É um APK debug para teste, não publicado na Play Store.
+- A prévia ESP é simulada; o app não lê nem modifica processos de jogos e não implementa aimbot real.
+- Nunca compartilhe sua senha ou tokens do GitHub.
